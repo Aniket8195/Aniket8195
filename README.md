@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#selected-projects">Projects</a>
-  · <a href="#aws-deployment">AWS</a>
+  · <a href="#employment-journey">Journey</a>
   · <a href="#tech-stack">Stack</a>
   <br>
   <a href="https://www.linkedin.com/in/aniket-patil-578244228">LinkedIn</a>
@@ -94,34 +94,22 @@ flowchart TD
 
 </details>
 
-## AWS deployment
+## Employment journey
 
-<p align="center"><kbd>GitHub Actions · AWS frontend delivery</kbd><br>
-  <img width="570" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=21&amp;duration=3600&amp;pause=410&amp;color=FFD28A&amp;background=0B1321&amp;center=true&amp;vCenter=true&amp;width=570&amp;height=57&amp;lines=%24+build+%E2%86%92+React+%2B+TypeScript;%24+deploy+%E2%86%92+Amazon+S3;%24+serve+%E2%86%92+CloudFront+over+HTTPS" alt="Frontend delivery stages: build with GitHub Actions, publish to S3, serve through CloudFront">
+<p align="center"><kbd>aniket@dev: ~/career $ git log --reverse</kbd><br>
+  <img width="520" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=22&amp;duration=1650&amp;pause=350&amp;color=77E8CE&amp;background=0B1321&amp;width=520&amp;height=118&amp;multiline=true&amp;groups=3,3,3&amp;lines=01++INTELLICURIA;++++Dec+2024+%E2%80%93+Mar+2025;++++Full+Stack+Developer+Intern;02++PRANACHAIN;++++Mar+2025+%E2%80%93+Aug+2025;++++Software+Engineer+Intern;03++COFORGE;++++Aug+2025+%E2%80%93+Present;++++Software+Consultant" alt="Career timeline: Intellicuria, full stack developer intern from December 2024 to March 2025. PranaChain, software engineer intern from March to August 2025. Coforge, software consultant since August 2025.">
 </p>
 
-A simplified view of the AWS frontend delivery setup I worked with at **PranaChain**.
+<details>
+<summary><strong>View roles and highlights</strong></summary>
 
-```mermaid
-flowchart TD
-    accTitle: PranaChain frontend build and delivery paths
-    Code["React source"] build@-->|builds in CI| CI["GitHub Actions"]
-    CI publish@-->|uploads build| Bucket[("Amazon S3")]
+| Company | Dates | Role and work |
+| :--- | :--- | :--- |
+| Intellicuria | Dec 2024 – Mar 2025 | **Full Stack Developer Intern** · Built features for Clinisio with React, Node.js, and TypeScript. |
+| PranaChain | Mar 2025 – Aug 2025 | **Software Engineer Intern** · Built a React and TypeScript frontend and automated AWS deployments with GitHub Actions. |
+| Coforge | Aug 2025 – Present | **Software Consultant** · Worked on customer-facing Next.js and Spring Boot applications and prototyped natural-language database queries with AWS Bedrock. |
 
-    Browser["Browser"] visit@-->|HTTPS request| Edge["CloudFront"]
-    Edge fetch@-->|fetches static assets| Bucket
-    Cert["AWS Certificate Manager"] -.->|TLS certificate| Edge
-
-    build@{ animation: slow }
-    publish@{ animation: slow }
-    visit@{ animation: slow }
-    fetch@{ animation: slow }
-
-    classDef app fill:#142039,stroke:#8ba8ff,color:#f4f7ff
-    classDef aws fill:#302014,stroke:#ffbc65,color:#fff2d9
-    class Code,CI,Browser app
-    class Bucket,Edge,Cert aws
-```
+</details>
 
 ## Tech stack
 
