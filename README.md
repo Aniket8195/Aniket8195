@@ -1,7 +1,3 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&amp;height=205&amp;color=0:070A14,42:132443,67:145663,100:1D1638&amp;text=ANIKET%20PATIL&amp;fontColor=E1FFF9&amp;fontSize=74&amp;fontFamily=monospace&amp;fontAlignY=50&amp;animation=fadeIn" alt="Aniket Patil" width="100%">
-</h1>
-
 <p align="center"><strong>Full Stack Developer</strong> · Pune, India</p>
 
 <p align="center"><kbd>aniket@dev: ~</kbd><br>
@@ -96,8 +92,8 @@ flowchart TD
 
 ## Employment journey
 
-<p align="center"><kbd>aniket@dev: ~/career $ git log --reverse</kbd><br>
-  <img width="520" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=22&amp;duration=1650&amp;pause=350&amp;color=77E8CE&amp;background=0B1321&amp;width=520&amp;height=118&amp;multiline=true&amp;groups=3,3,3&amp;lines=01++INTELLICURIA;++++Dec+2024+%E2%80%93+Mar+2025;++++Full+Stack+Developer+Intern;02++PRANACHAIN;++++Mar+2025+%E2%80%93+Aug+2025;++++Software+Engineer+Intern;03++COFORGE;++++Aug+2025+%E2%80%93+Present;++++Software+Consultant" alt="Career timeline: Intellicuria, full stack developer intern from December 2024 to March 2025. PranaChain, software engineer intern from March to August 2025. Coforge, software consultant since August 2025.">
+<p align="center"><kbd>aniket@dev: ~/career $ git log</kbd><br>
+  <img width="520" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=22&amp;duration=1650&amp;pause=350&amp;color=77E8CE&amp;background=0B1321&amp;width=520&amp;height=118&amp;multiline=true&amp;groups=3,3,3&amp;lines=01++COFORGE;++++Aug+2025+%E2%80%93+Present;++++Software+Consultant;02++PRANACHAIN;++++Mar+2025+%E2%80%93+Aug+2025;++++Software+Engineer+Intern;03++INTELLICURIA;++++Dec+2024+%E2%80%93+Mar+2025;++++Full+Stack+Developer+Intern" alt="Career timeline: Coforge, software consultant since August 2025. PranaChain, software engineer intern from March to August 2025. Intellicuria, full stack developer intern from December 2024 to March 2025.">
 </p>
 
 <details>
@@ -105,9 +101,9 @@ flowchart TD
 
 | Company | Dates | Role and work |
 | :--- | :--- | :--- |
-| Intellicuria | Dec 2024 – Mar 2025 | **Full Stack Developer Intern** · Built features for Clinisio with React, Node.js, and TypeScript. |
-| PranaChain | Mar 2025 – Aug 2025 | **Software Engineer Intern** · Built a React and TypeScript frontend and automated AWS deployments with GitHub Actions. |
 | Coforge | Aug 2025 – Present | **Software Consultant** · Worked on customer-facing Next.js and Spring Boot applications and prototyped natural-language database queries with AWS Bedrock. |
+| PranaChain | Mar 2025 – Aug 2025 | **Software Engineer Intern** · Built a React and TypeScript frontend and automated AWS deployments with GitHub Actions. |
+| Intellicuria | Dec 2024 – Mar 2025 | **Full Stack Developer Intern** · Built features for Clinisio with React, Node.js, and TypeScript. |
 
 </details>
 
