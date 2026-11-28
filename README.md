@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="#selected-projects">Projects</a>
+  · <a href="#aws-deployment">AWS</a>
+  · <a href="#tech-stack">Stack</a>
+  <br>
   <a href="https://www.linkedin.com/in/aniket-patil-578244228">LinkedIn</a>
   · <a href="https://leetcode.com/u/Aniket9518/">LeetCode</a>
   · <a href="https://github.com/Aniket8195?tab=repositories">Repositories</a>
@@ -28,19 +32,69 @@ A local-first Chrome extension and web app that lets you search your browsing hi
 
 `Next.js` · `Chrome Manifest V3` · `IndexedDB` · `Ollama` · `pgvector`
 
+<details>
+<summary><strong>Trace a BrowseMind query</strong></summary>
+
+```mermaid
+flowchart TD
+    accTitle: BrowseMind browsing history and question flow
+    Chrome["Chrome extension"] -->|captures history| Local[("IndexedDB")]
+    Local -.->|periodic sync| Index[("Supabase pgvector")]
+    App["Next.js app"] query@-->|semantic search| Index
+    Index context@-->|relevant pages| App
+    App -->|sends prompt with context| Model["Ollama"]
+    Model answer@-->|answer with citations| App
+
+    query@{ animation: slow }
+    context@{ animation: slow }
+    answer@{ animation: slow }
+    classDef browser fill:#142039,stroke:#a9bcff,color:#f4f7ff
+    classDef data fill:#12312f,stroke:#77e8ce,color:#edfffa
+    class Chrome,App browser
+    class Local,Index,Model data
+```
+
+</details>
+
 ### StudyWiz
 
 <p align="center"><kbd>React web app · StudyWiz</kbd><br>
   <img width="570" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=21&amp;duration=3600&amp;pause=410&amp;color=77E8CE&amp;background=0B1321&amp;center=true&amp;vCenter=true&amp;width=570&amp;height=57&amp;lines=React+%E2%86%92+browse+study+rooms;API+gateway+%E2%86%92+route+requests;Eureka+%E2%86%92+discover+services" alt="StudyWiz flow: React study rooms, API gateway routing, and Eureka discovery">
 </p>
 
-A study-room platform for finding study partners and joining public or private rooms. Its backend runs four Spring Boot microservices behind an API gateway, with Eureka for service discovery.
+A study-room platform for finding study partners and joining public or private rooms. Its backend includes room, user, and video services, an API gateway, and Eureka for service discovery.
 
 `React` · `Java` · `Spring Boot` · `Spring Cloud`
 
 [Backend](https://github.com/Aniket8195/StudyWiz) · [Frontend](https://github.com/Aniket8195/StudyWizApp)
 
-## AWS & delivery
+<details>
+<summary><strong>Trace a StudyWiz request</strong></summary>
+
+```mermaid
+flowchart TD
+    accTitle: StudyWiz request routing and service discovery
+    UI["React web app"] request@-->|room request| Gateway["Spring Cloud Gateway"]
+    Gateway route@-->|routes requests| Services
+    Gateway -.->|discovers instances| Eureka["Eureka registry"]
+    Services -.->|register instances| Eureka
+    subgraph Services["Spring Boot services"]
+        Rooms["Rooms"]
+        Users["Users"]
+        Video["Video"]
+    end
+
+    request@{ animation: slow }
+    route@{ animation: slow }
+    classDef web fill:#142039,stroke:#a9bcff,color:#f4f7ff
+    classDef service fill:#12312f,stroke:#77e8ce,color:#edfffa
+    class UI web
+    class Gateway,Rooms,Users,Video,Eureka service
+```
+
+</details>
+
+## AWS deployment
 
 <p align="center"><kbd>GitHub Actions · AWS frontend delivery</kbd><br>
   <img width="570" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=21&amp;duration=3600&amp;pause=410&amp;color=FFD28A&amp;background=0B1321&amp;center=true&amp;vCenter=true&amp;width=570&amp;height=57&amp;lines=%24+build+%E2%86%92+React+%2B+TypeScript;%24+deploy+%E2%86%92+Amazon+S3;%24+serve+%E2%86%92+CloudFront+over+HTTPS" alt="Frontend delivery stages: build with GitHub Actions, publish to S3, serve through CloudFront">
@@ -49,12 +103,19 @@ A study-room platform for finding study partners and joining public or private r
 A simplified view of the AWS frontend delivery setup I worked with at **PranaChain**.
 
 ```mermaid
-flowchart LR
-    Code["React app"] --> CI["GitHub Actions"]
-    CI --> Bucket[("Amazon S3")]
-    Bucket --> Edge["CloudFront"]
-    Cert["AWS Certificate Manager"] -.-> Edge
-    Edge --> Browser["Browser"]
+flowchart TD
+    accTitle: PranaChain frontend build and delivery paths
+    Code["React source"] build@-->|builds in CI| CI["GitHub Actions"]
+    CI publish@-->|uploads build| Bucket[("Amazon S3")]
+
+    Browser["Browser"] visit@-->|HTTPS request| Edge["CloudFront"]
+    Edge fetch@-->|fetches static assets| Bucket
+    Cert["AWS Certificate Manager"] -.->|TLS certificate| Edge
+
+    build@{ animation: slow }
+    publish@{ animation: slow }
+    visit@{ animation: slow }
+    fetch@{ animation: slow }
 
     classDef app fill:#142039,stroke:#8ba8ff,color:#f4f7ff
     classDef aws fill:#302014,stroke:#ffbc65,color:#fff2d9
@@ -76,7 +137,7 @@ flowchart LR
 **AWS Certified Developer – Associate** · **500+ data structures and algorithms problems solved**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;section=footer&amp;height=76&amp;color=0:070A14,52:132443,100:125B66&amp;text=OPEN%20TO%20COLLABORATE&amp;fontColor=A5FFED&amp;fontSize=27&amp;fontFamily=monospace&amp;fontAlignY=58&amp;animation=twinkling" alt="Open to collaborate" width="100%">
+  <a href="https://www.linkedin.com/in/aniket-patil-578244228"><img src="https://capsule-render.vercel.app/api?type=rect&amp;section=footer&amp;height=76&amp;color=0:070A14,52:132443,100:125B66&amp;text=OPEN%20TO%20COLLABORATE&amp;fontColor=A5FFED&amp;fontSize=27&amp;fontFamily=monospace&amp;fontAlignY=58&amp;animation=twinkling" alt="Connect with Aniket on LinkedIn to collaborate" width="100%"></a>
 </p>
 
 <p align="center">Spring Boot · React · AWS</p>
