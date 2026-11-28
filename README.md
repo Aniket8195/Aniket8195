@@ -1,18 +1,49 @@
-<h1 align="center">Hi 👋, I'm Aniket Patil</h1>
-<h3 align="center">Full Stack Web Developer</h3>
+<h1 align="center">Aniket Patil</h1>
 
-- 🔭 I’m currently working on **Spring Boot**
+<p align="center"><strong>Full Stack Developer</strong> · Pune, India</p>
 
-- 🌱 I’m currently learning **DevOps**
-
-- 👯 I’m looking to collaborate on **Spring Boot , AWS , React**
-
-- 💬 Ask me about **Spring Boot , React , AWS**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=18&amp;duration=3800&amp;pause=650&amp;color=65E4C7&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=36&amp;lines=React+%2F+Next.js+%2F+TypeScript;Java+%2F+Spring+Boot;AWS+%2F+Bedrock+%2F+RAG">
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=18&amp;duration=3800&amp;pause=650&amp;color=087969&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=36&amp;lines=React+%2F+Next.js+%2F+TypeScript;Java+%2F+Spring+Boot;AWS+%2F+Bedrock+%2F+RAG" alt="React, Next.js, TypeScript, Java, Spring Boot, AWS Bedrock, and RAG">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aniket-patil-578244228">LinkedIn</a>
+  · <a href="https://leetcode.com/u/Aniket9518/">LeetCode</a>
+  · <a href="https://github.com/Aniket8195?tab=repositories">Repositories</a>
+</p>
 
+I’m a software consultant at **Coforge**, building customer-facing web applications with **Next.js** and **Spring Boot**. I also built a proof of concept that lets business users query databases in plain English using AWS Bedrock and retrieval-augmented generation.
+
+## Selected projects
+
+### [BrowseMind](https://github.com/Aniket8195/BrowseMind)
+
+A local-first Chrome extension and web app that lets you search your browsing history and ask questions about the pages you’ve visited. It stores activity in IndexedDB and uses Ollama and Supabase pgvector to retrieve relevant pages and cite them in answers.
+
+`Next.js` · `Chrome Manifest V3` · `IndexedDB` · `Ollama` · `pgvector`
+
+### StudyWiz
+
+A study-room platform for finding study partners and joining public or private rooms. Its backend runs four Spring Boot microservices behind an API gateway, with Eureka for service discovery.
+
+`React` · `Java` · `Spring Boot` · `Spring Cloud`
+
+[Backend](https://github.com/Aniket8195/StudyWiz) · [Frontend](https://github.com/Aniket8195/StudyWizApp)
+
+## Tech stack
+
+![TypeScript, React, Next.js, Java, Spring, PostgreSQL, AWS, and Docker](https://skillicons.dev/icons?i=ts,react,nextjs,java,spring,postgres,aws,docker&perline=8)
+
+| Area | Tools |
+| :--- | :--- |
+| Frontend | React, Next.js, TypeScript |
+| Backend | Java, Spring Boot, Node.js, Express |
+| Data & AI | PostgreSQL, MongoDB, pgvector, AWS Bedrock, Ollama |
+| Cloud & delivery | AWS, Docker, Kubernetes, GitHub Actions |
+
+**AWS Certified Developer – Associate** · **500+ data structures and algorithms problems solved**
+
+Open to collaborating on Spring Boot, React, and AWS projects.
