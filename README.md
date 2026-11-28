@@ -1,4 +1,6 @@
-<h1 align="center">Aniket Patil</h1>
+<h1 align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&amp;height=205&amp;color=0:070A14,42:132443,67:145663,100:1D1638&amp;text=ANIKET%20PATIL&amp;fontColor=E1FFF9&amp;fontSize=74&amp;fontFamily=monospace&amp;fontAlignY=50&amp;animation=fadeIn" alt="Aniket Patil" width="100%">
+</h1>
 
 <p align="center"><strong>Full Stack Developer</strong> · Pune, India</p>
 
@@ -46,4 +48,8 @@ A study-room platform for finding study partners and joining public or private r
 
 **AWS Certified Developer – Associate** · **500+ data structures and algorithms problems solved**
 
-Open to collaborating on Spring Boot, React, and AWS projects.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;section=footer&amp;height=76&amp;color=0:070A14,52:132443,100:125B66&amp;text=OPEN%20TO%20COLLABORATE&amp;fontColor=A5FFED&amp;fontSize=27&amp;fontFamily=monospace&amp;fontAlignY=58&amp;animation=twinkling" alt="Open to collaborate" width="100%">
+</p>
+
+<p align="center">Spring Boot · React · AWS</p>
