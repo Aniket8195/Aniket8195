@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="#selected-projects">Projects</a>
+  <a href="#tech-stack">Stack</a>
+  · <a href="#selected-projects">Projects</a>
   · <a href="#employment-journey">Journey</a>
-  · <a href="#tech-stack">Stack</a>
   <br>
   <a href="https://www.linkedin.com/in/aniket-patil-578244228">LinkedIn</a>
   · <a href="https://leetcode.com/u/Aniket9518/">LeetCode</a>
@@ -15,6 +15,22 @@
 </p>
 
 I’m a software consultant at **Coforge**, building customer-facing web applications with **Next.js** and **Spring Boot**. I also built a proof of concept that lets business users query databases in plain English using AWS Bedrock and retrieval-augmented generation.
+
+## Tech stack
+
+![Cherry blossom tree with hanging skill tags for React, Next.js, TypeScript, Java, Spring Boot, Node.js, Express, PostgreSQL, MongoDB, pgvector, AWS Bedrock, Ollama, AWS, Docker, Kubernetes, GitHub Actions](assets/skill-tree.webp)
+
+<details>
+<summary>View skills by area</summary>
+
+| Area | Tools |
+| :--- | :--- |
+| Frontend | React, Next.js, TypeScript |
+| Backend | Java, Spring Boot, Node.js, Express |
+| Data & AI | PostgreSQL, MongoDB, pgvector, AWS Bedrock, Ollama |
+| Cloud & delivery | AWS, Docker, Kubernetes, GitHub Actions |
+
+</details>
 
 ## Selected projects
 
@@ -106,17 +122,6 @@ flowchart TD
 | Intellicuria | Dec 2024 – Mar 2025 | **Full Stack Developer Intern** · Built features for Clinisio with React, Node.js, and TypeScript. |
 
 </details>
-
-## Tech stack
-
-![TypeScript, React, Next.js, Java, Spring, PostgreSQL, AWS, and Docker](https://skillicons.dev/icons?i=ts,react,nextjs,java,spring,postgres,aws,docker&perline=8)
-
-| Area | Tools |
-| :--- | :--- |
-| Frontend | React, Next.js, TypeScript |
-| Backend | Java, Spring Boot, Node.js, Express |
-| Data & AI | PostgreSQL, MongoDB, pgvector, AWS Bedrock, Ollama |
-| Cloud & delivery | AWS, Docker, Kubernetes, GitHub Actions |
 
 **AWS Certified Developer – Associate** · **500+ data structures and algorithms problems solved**
 
