@@ -108,9 +108,7 @@ flowchart TD
 
 ## Employment journey
 
-<p align="center"><kbd>aniket@dev: ~/career $ git log</kbd><br>
-  <img width="520" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=22&amp;duration=1650&amp;pause=350&amp;color=77E8CE&amp;background=0B1321&amp;width=520&amp;height=118&amp;multiline=true&amp;groups=3,3,3&amp;lines=01++COFORGE;++++Aug+2025+%E2%80%93+Present;++++Software+Consultant;02++PRANACHAIN;++++Mar+2025+%E2%80%93+Aug+2025;++++Software+Engineer+Intern;03++INTELLICURIA;++++Dec+2024+%E2%80%93+Mar+2025;++++Full+Stack+Developer+Intern" alt="Career timeline: Coforge, software consultant since August 2025. PranaChain, software engineer intern from March to August 2025. Intellicuria, full stack developer intern from December 2024 to March 2025.">
-</p>
+![Train journey from Intellicuria (Full Stack Developer Intern, Dec 2024 – Mar 2025) to PranaChain (Software Engineer Intern, Mar – Aug 2025) to Coforge (Software Consultant, Aug 2025 – Present)](assets/journey.webp)
 
 <details>
 <summary><strong>View roles and highlights</strong></summary>
